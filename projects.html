@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A gallery of my recent projects, built with semantic HTML and accessibility in mind.">
+    <title>Projects | Semantic Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="index.html" class="logo" aria-label="Portfolio Home">
+                <span style="font-size: 1.5rem; font-weight: 800; color: var(--accent-glow);">SP.</span>
+            </a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="container" style="padding-top: 6rem;">
+            <h1 style="font-size: 3.5rem; margin-bottom: 3rem;">Selected Projects</h1>
+            <div role="region" aria-label="Project Gallery" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 3rem;">
+                
+                <figure class="glass-card">
+                    <div style="height: 200px; background: var(--secondary-bg); border-radius: 0.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                         <div style="width: 100%; height: 100%; background: linear-gradient(45deg, #0f172a, #38bdf8); opacity: 0.5;"></div>
+                    </div>
+                    <figcaption>
+                        <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem;">The Semantic Engine</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A web platform mapping data schemas to semantic HTML structures automatically.</p>
+                        <a href="#" class="project-link" aria-label="View Semantic Engine details">View Project &rarr;</a>
+                    </figcaption>
+                </figure>
+
+                <figure class="glass-card">
+                    <div style="height: 200px; background: var(--secondary-bg); border-radius: 0.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                         <div style="width: 100%; height: 100%; background: linear-gradient(45deg, #1e293b, #0ea5e9); opacity: 0.5;"></div>
+                    </div>
+                    <figcaption>
+                        <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Inclusive UI Kit</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A library of accessible web components designed for universal usability.</p>
+                        <a href="#" class="project-link" aria-label="View Inclusive UI Kit details">View Project &rarr;</a>
+                    </figcaption>
+                </figure>
+
+                <figure class="glass-card">
+                    <div style="height: 200px; background: var(--secondary-bg); border-radius: 0.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                         <div style="width: 100%; height: 100%; background: linear-gradient(45deg, #0f172a, #38bdf8); opacity: 0.3;"></div>
+                    </div>
+                    <figcaption>
+                        <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem;">SEO Auditor Pro</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A machine learning tool that analyzes and improves website accessibility and SEO.</p>
+                        <a href="#" class="project-link" aria-label="View SEO Auditor Pro details">View Project &rarr;</a>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p style="text-align: center; color: var(--text-muted); font-size: 0.875rem;">
+                &copy; 2026 Semantic Portfolio. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <style>
+        .project-link {
+            display: inline-block;
+            font-weight: 600;
+            color: var(--accent-glow);
+        }
+        .project-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

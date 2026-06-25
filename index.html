@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio of a Creative Developer focused on Semantic HTML5 and Accessibility.">
+    <meta property="og:title" content="Semantic Portfolio | Creative Developer">
+    <meta property="og:description" content="Exploring the intersection of design and accessibility.">
+    <title>Home | Semantic Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="index.html" class="logo" aria-label="Portfolio Home">
+                <span style="font-size: 1.5rem; font-weight: 800; color: var(--accent-glow);">SP.</span>
+            </a>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container animate-fade-in">
+                <h1 id="hero-heading">Architecting the Accessible Web.</h1>
+                <p>I build elegant, high-performance digital experiences with a focus on semantic integrity and universal design.</p>
+                <div class="hero-cta">
+                    <a href="projects.html" class="glass-card" style="padding: 1rem 2rem; display: inline-block; font-weight: 600;">View My Work</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-work" aria-labelledby="featured-heading" style="padding: 4rem 1.5rem;">
+            <div class="container">
+                <h2 id="featured-heading" style="font-size: 2.5rem; margin-bottom: 3rem; text-align: center;">Featured Expertise</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <article class="glass-card">
+                        <h3>Semantic Mastery</h3>
+                        <p>Structuring data for both humans and machines, ensuring SEO and interoperability.</p>
+                    </article>
+                    <article class="glass-card">
+                        <h3>Accessible Design</h3>
+                        <p>Inclusive interfaces that empower users of all abilities through WCAG best practices.</p>
+                    </article>
+                    <article class="glass-card">
+                        <h3>Performance first</h3>
+                        <p>Optimized assets and clean code for lightning-fast loading and smooth interactions.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>Semantic Portfolio</h3>
+                    <p style="margin-top: 1rem; color: var(--text-muted);">Built with ❤️ and Semantic HTML5.</p>
+                </div>
+                <nav aria-label="Footer Social Links">
+                    <h3>Connect</h3>
+                    <ul style="display: block; margin-top: 1rem;">
+                        <li style="margin-bottom: 0.5rem;"><a href="#">GitHub</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="#">LinkedIn</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="#">Twitter</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <p style="margin-top: 4rem; text-align: center; color: var(--text-muted); font-size: 0.875rem;">
+                &copy; 2026 Semantic Portfolio. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
